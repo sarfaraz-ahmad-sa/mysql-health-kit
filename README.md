@@ -90,6 +90,8 @@ GRANT PROCESS ON *.* TO 'health_monitor'@'localhost';
 ## Related
 
 - [sql-server-health-kit](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit) — the same idea for Microsoft SQL Server (T-SQL)
+- [env-doctor](https://github.com/sarfaraz-ahmad-sa/env-doctor) — read-only PHP CLI that catches Laravel `.env` production mistakes
+- [laravel-production-checklist](https://github.com/sarfaraz-ahmad-sa/laravel-production-checklist) — pre-release checklist and deploy guides for Laravel
 - [OpenReportOps](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) — open-source reporting analysis toolkit with an MCP server
 - [Profile](https://github.com/sarfaraz-ahmad-sa) · [Portfolio](https://sarfaraz-ahmad-sa.github.io/SarfarazAhmad/)
 
